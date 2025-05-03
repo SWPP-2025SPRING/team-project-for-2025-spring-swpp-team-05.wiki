@@ -62,7 +62,7 @@
 </div>
 </details>
 <details>
-<summary> <strong> 🚸 페어 프로그래밍 일지 일지 </strong> </summary>
+<summary> <strong> 🚸 페어 프로그래밍 일지 </strong> </summary>
 <div markdown="1">
 
 [[📌 페어 프로그래밍 일지 템플릿|페어 프로그래밍 일지 템플릿]] <br>
