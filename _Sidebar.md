@@ -4,7 +4,7 @@
 
 
 <details open>
-<summary> <strong> 📖 위키와 학습정리 </strong> </summary>
+<summary> <strong> 📖 위키 </strong> </summary>
 <div markdown="1">
 
 <!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
