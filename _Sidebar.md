@@ -55,7 +55,20 @@
 
 </div>
 </details>
+<details>
+<summary> <strong> 📑 회의록 </strong> </summary>
+<div markdown="1">
 
+<!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
+<strong> 0️⃣ Phase 0 </strong> <br>
+<strong> 1️⃣ Phase 1 </strong> <br>
+<strong> 2️⃣ Phase 2 </strong> <br>
+<strong> 3️⃣ Phase 3 </strong> <br>
+<strong> 4️⃣ Phase 4 </strong> <br>
+
+
+</div>
+</details>
 <details>
 <summary> <strong> 🚸 페어 프로그래밍 일지 일지 </strong> </summary>
 <div markdown="1">
@@ -76,25 +89,7 @@
 
 </div>
 </details>
-<details>
-<summary> <strong> 📑 회의록 </strong> </summary>
-<div markdown="1">
 
-<!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
-<strong> 0️⃣ Phase 0 </strong> <br>
-<strong> 1️⃣ Phase 1 </strong> <br>
-
-<strong> 2️⃣ Phase 2 </strong> <br>
-
-<strong> 3️⃣ Phase 3 </strong> <br>
-
-<strong> 4️⃣ Phase 4 </strong> <br>
-
-
-
-
-</div>
-</details>
 
 
 
