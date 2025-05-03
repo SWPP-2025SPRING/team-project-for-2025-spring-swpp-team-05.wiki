@@ -80,7 +80,7 @@
 <div markdown="1">
 
 <!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
-<strong> 1️⃣ Phase 0 </strong> <br>
+<strong> 0️⃣ Phase 0 </strong> <br>
 <strong> 1️⃣ Phase 1 </strong> <br>
 
 <strong> 2️⃣ Phase 2 </strong> <br>
