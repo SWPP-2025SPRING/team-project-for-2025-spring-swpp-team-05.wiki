@@ -1,14 +1,6 @@
 ## 개발 문서
 
 
-<details open>
-<summary> <strong> 👷🏻 기술적 도전 </strong> </summary>
-<div markdown="1">
-
-<!-- 여기에 기술적 도전 링크를 넣어주세요 -->
-
-</div>
-</details>
 
 
 <details open>
