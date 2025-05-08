@@ -1,40 +1,3 @@
-## 개발 문서
-
-
-
-
-<details open>
-<summary> <strong> 📖 위키 </strong> </summary>
-<div markdown="1">
-
-<!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
-
-
-
-</div>
-</details>
-
-
-<details>
-<summary> <strong> 🚧 트러블슈팅 </strong> </summary>
-<div markdown="1">
-
-<!-- 여기에 트러블슈팅 로그 링크를 넣어주세요 -->
-
-</div>
-</details>
-
-
-
-## 팀 문화
-
-[[🧸 팀 소개|Home]] <br>
-[[⛺️ 그라운드 룰|그라운드 룰]] <br>
-[[🍞 커밋 컨벤션|커밋 컨벤션]] <br>
-[[🧈 이슈, PR 컨벤션|이슈, PR 컨벤션]] <br>
-[[🥞 브랜치 전략|브랜치 전략]] <br>
-
-
 ## 그룹 기록
 
 <details>
@@ -54,6 +17,7 @@
 <!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
 <strong> 0️⃣ Phase 0 </strong> <br>
 <strong> 1️⃣ Phase 1 </strong> <br>
+[[4월 28일 회의록]]<br>
 [[5월 4일 회의록]]<br>
 <strong> 2️⃣ Phase 2 </strong> <br>
 <strong> 3️⃣ Phase 3 </strong> <br>
@@ -80,6 +44,47 @@
 
 [[🗓️ 데일리 스크럼 캘린더|데일리 스크럼 캘린더]] <br>
 [[📌 데일리 스크럼 템플릿|데일리 스크럼 템플릿]] <br>
+
+</div>
+</details>
+
+
+## 팀 문화
+
+[[🧸 팀 소개|Home]] <br>
+[[⛺️ 그라운드 룰|그라운드 룰]] <br>
+[[🍞 커밋 컨벤션|커밋 컨벤션]] <br>
+[[🧈 이슈, PR 컨벤션|이슈, PR 컨벤션]] <br>
+[[🥞 브랜치 전략|브랜치 전략]] <br>
+
+
+
+
+
+
+
+## 개발 문서
+
+
+
+
+<details open>
+<summary> <strong> 📖 위키 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
+
+
+
+</div>
+</details>
+
+
+<details>
+<summary> <strong> 🚧 트러블슈팅 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 트러블슈팅 로그 링크를 넣어주세요 -->
 
 </div>
 </details>
