@@ -54,6 +54,7 @@
 <!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
 <strong> 0️⃣ Phase 0 </strong> <br>
 <strong> 1️⃣ Phase 1 </strong> <br>
+[[5월 4일 회의록]]<br>
 <strong> 2️⃣ Phase 2 </strong> <br>
 <strong> 3️⃣ Phase 3 </strong> <br>
 <strong> 4️⃣ Phase 4 </strong> <br>
